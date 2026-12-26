@@ -18,6 +18,10 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
+Or use Docker from the repository root, then open http://localhost:8000.
+Build once with `docker build -t bitrot-demo .` and start the app with
+`docker run --rm -p 127.0.0.1:8000:8000 bitrot-demo`.
+
 `/img?fmt=png&bits=1&seed=3` renders the corrupted file directly; change `bits`
 and `seed` to get different damage.
 
